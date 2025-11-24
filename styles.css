@@ -1,0 +1,119 @@
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+    line-height: 1.6;
+    font-size: large;
+}
+
+/* headings use a different system-safe font */
+h1, h2 {
+    font-family: "Times New Roman", Times, serif;
+
+}
+
+/* ACCESSIBILITY */
+.skip-link {
+    position: absolute;
+    left: -999px;
+    top: 0;
+    background: #a9a9a9;
+    padding: 10px;
+    z-index: 99;
+}
+
+.skip-link:focus {
+    left: 10px;
+    top: 10px;
+}
+
+.subtitle {
+    margin-top: 5px;
+    font-size: 1rem;
+}
+
+/* header */
+.header {
+    text-align: center;
+    background: #141e39;
+    color: white;
+    padding: 20px;
+}
+
+
+/* page container */
+.container {
+    padding: 20px;
+    display: grid;
+    gap: 20px;
+}
+
+/* sections with card layout */
+.section {
+    background: white;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.12);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* responsive image */
+.candidate-photo {
+    width: 100%;
+    height: auto;     
+    border-radius: 5px;
+}
+
+/* responsive form */
+.volunteer-form {
+    display: grid;
+    gap: 10px;
+}
+
+/* buttons */
+.btn {
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;  
+    margin-top: 10px;
+}
+
+.btn:hover {
+     background: #1e3a8a;           /* hover color change */
+}
+
+/* footer */
+.footer {
+    text-align: center;
+    background: #141e39;
+    color: white;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.footer a {
+    color: #ffd966;
+}
+
+@media (min-width: 700px) {
+  .about-grid {
+    grid-template-columns: 1fr 1.5fr;   /* two-column layout */
+  }
+
+  .container {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  #about {
+    grid-column: 1 / -1;              
+  }
+}
